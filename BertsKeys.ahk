@@ -34,6 +34,12 @@ CapsLock & t::
     Run("taskmgr.exe")
 }
 
+; Fullscreen the active window
+CapsLock & f::
+{
+    WinMaximize("A")
+}
+
 ; Auto clicker
 AutoClicking := false
 
