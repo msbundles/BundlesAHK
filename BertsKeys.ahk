@@ -9,12 +9,12 @@ SetStoreCapsLockMode(false)
 A_TrayMenu.Insert("3&", "Show Keybinds", ShowKeybinds)
 
 ; Sending current window to left or right screen and maximizing
-CapsLock & q::
+CapsLock & e::
 {
     MvWindowFullscreenL()
 }
 
-CapsLock & w::
+CapsLock & r::
 {
     MvWindowFullscreenR()
 }
@@ -53,23 +53,3 @@ CapsLock & g::
     else
         SetTimer(AutoClick, 0)
 }
-
-; Toggle volume2scroll
-Volume2ScrollMode := false
-
-CapsLock & s::
-{
-    global Volume2ScrollMode
-    Volume2ScrollMode := !Volume2ScrollMode
-    TrayTip("Volume Wheel", Volume2ScrollMode ? "Scroll Mode ON" : "Scroll Mode OFF", "Mute")
-}
-
-; If scroll mode on remap volume to scroll wheel
-#HotIf Volume2ScrollMode
-Volume_Up:: Send("{WheelDown}")
-Volume_Down:: Send("{WheelUp}")
-
-; Allow access to volume control with a hotkey combo
-CapsLock & Volume_Up:: Send("{Volume_Up}")
-CapsLock & Volume_Down:: Send("{Volume_Down}")
-#HotIf

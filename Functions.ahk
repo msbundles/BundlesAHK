@@ -25,14 +25,13 @@ ShowKeybinds(*) {
     HelpText := "
     (
         Global Prefix: Caps Lock
-        Toggle Volume2Scroll: s
-            Use prefix key to adjust volume while Volume2Scroll is active
         Toggle AutoClicker: g
-        Toggle CapsLock: c
         Show/Hide Desktop: d
-        Move current window to left screen: q
-        Move current window to right screen: w
+        Move current window to left screen: e
+        Move current window to right screen: r
+        Fullscreen current window: f
         Open Task Manager: t
+        Open Calculator: c
     )"
     MsgBox(HelpText, "Bert's Keys Help")
 }
