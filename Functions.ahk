@@ -29,6 +29,8 @@ ShowKeybinds(*) {
         Show/Hide Desktop: d
         Move current window to left screen: e
         Move current window to right screen: r
+        Move to left virtual desktop: 1
+        Move to right virtual desktop: 2
         Fullscreen current window: f
         Open Task Manager: t
         Open Calculator: c
