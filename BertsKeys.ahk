@@ -4,6 +4,9 @@
 ; Disabling caps lock
 *CapsLock:: return
 
+; All mouse move/click coordinates will be based on the active screen
+CoordMode("Mouse", "Screen")
+
 ; Adding help popup to right click menu
 A_TrayMenu.Insert("3&", "Show Keybinds", ShowKeybinds)
 
@@ -53,3 +56,28 @@ CapsLock & g::
     else
         SetTimer(AutoClick, 0)
 }
+
+; If firefox is open with google photos focused
+#HotIf WinActive("ahk_exe firefox.exe")
+    && InStr(WinGetTitle("A"), "Google Photos — Mozilla Firefox")
+
+CapsLock & b::
+{
+    ; Coords based on wide screen
+    Click(3342, 135)
+    Sleep(500)
+    Click(1917, 822)
+    Sleep(500)
+    MouseMove(1723, 672) 
+}
+
+CapsLock & p::
+{
+    ; Coords based on wide screen
+    Click(3371, 142)
+    Sleep(500)
+    Click(3316, 304)
+    Sleep(500)
+    MouseMove(1723, 672) 
+}
+#HotIf
