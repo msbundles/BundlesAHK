@@ -14,19 +14,6 @@ A_TrayMenu.Insert("3&", "Show Keybinds", ShowKeybinds)
 CapsLock & e:: MvWindowFullscreenL()
 CapsLock & r:: MvWindowFullscreenR()
 
-; Move cursor to monitor one or two
-CapsLock & 1::
-{
-    MonitorGet(1, &left, &top, &right, &bottom)
-    MouseMove((left + right) // 2, (top + bottom) // 2, 0)
-}
-
-CapsLock & 2::
-{
-    MonitorGet(2, &left, &top, &right, &bottom)
-    MouseMove((left + right) // 2, (top + bottom) // 2, 0)
-}
-
 ; Moving virtual desktops
 CapsLock & 3:: Send("#^{Left}")
 CapsLock & 4:: Send("#^{Right}")

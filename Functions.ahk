@@ -37,8 +37,6 @@ ShowKeybinds(*) {
         If Google Photos open on Main Screen in Firefox:
             Delete selected photos: b
         
-        Move cursor to left monitor: 1
-        Move cursor to right monitor: 2
         Switch to previous virtual desktop: 3
         Switch to next virtual desktop: 4
     )"
