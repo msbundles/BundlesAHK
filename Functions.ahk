@@ -16,9 +16,39 @@ MvWindowFullscreenL() {
     return
 }
 
-AutoClick(*)
-{
+AutoClick(*) {
     Click
+}
+
+; Gets the monitor of the active window
+ActiveWindowMonitor() {
+    hwnd := WinGetID("A")
+    WinGetPos &x, &y, &w, &h, hwnd
+
+    centerX := x + w // 2
+    centerY := y + h // 2
+
+    loop MonitorGetCount() {
+        MonitorGet A_Index, &left, &top, &right, &bottom
+
+        if (centerX >= left
+            && centerX < right
+            && centerY >= top
+            && centerY < bottom)
+            return A_Index
+    }
+
+    return 0
+}
+
+; Checks active window to see if it is a firefox window open to a certian tab on monitor 2
+CheckFirefoxActive(ffTitle) {
+    if (WinActive("ahk_exe firefox.exe") 
+        && InStr(WinGetTitle("A"), ffTitle) 
+        && ActiveWindowMonitor() = 2) {
+            return 1
+    }
+    return 0
 }
 
 ShowKeybinds(*) {

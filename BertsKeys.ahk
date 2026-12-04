@@ -44,17 +44,17 @@ CapsLock & g::
         SetTimer(AutoClick, 0)
 }
 
+
 ; If firefox is open with google photos focused
-#HotIf WinActive("ahk_exe firefox.exe")
-    && InStr(WinGetTitle("A"), "Google Photos — Mozilla Firefox")
+#HotIf CheckFirefoxActive("Google Photos — Mozilla Firefox")
 
 CapsLock & b::
 {
     ; Coords based on wide screen
     Click(3342, 135)
-    Sleep(500)
+    Sleep(250)
     Click(1917, 822)
-    Sleep(500)
+    Sleep(250)
     MouseMove(1723, 672) 
 }
 
@@ -62,9 +62,9 @@ CapsLock & p::
 {
     ; Coords based on wide screen
     Click(3371, 142)
-    Sleep(500)
+    Sleep(250)
     Click(3316, 304)
-    Sleep(500)
+    Sleep(250)
     MouseMove(1723, 672) 
 }
 #HotIf
