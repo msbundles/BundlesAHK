@@ -2,10 +2,11 @@
 #Include C:\Users\aidan\Documents\AutoHotkey\Functions.ahk
 
 ; Disabling caps lock
-*CapsLock:: return
+SetCapsLockState("AlwaysOff")
 
-; All mouse move/click coordinates will be based on the active screen
+; All mouse move/click and pixel search coordinates will be based on the active screen
 CoordMode("Mouse", "Screen")
+CoordMode("Pixel", "Screen")
 
 ; Adding help popup to right click menu
 A_TrayMenu.Insert("3&", "Show Keybinds", ShowKeybinds)
@@ -17,9 +18,6 @@ CapsLock & r:: MvWindowFullscreenR()
 ; Moving virtual desktops
 CapsLock & 3:: Send("#^{Left}")
 CapsLock & 4:: Send("#^{Right}")
-
-; Show and hide desktop
-CapsLock & d::#d
 
 ; Open calculator
 CapsLock & c:: Run("calc.exe")
@@ -67,4 +65,23 @@ CapsLock & p::
     Sleep(250)
     MouseMove(1723, 672) 
 }
+
+#HotIf
+
+; Hotkeys for gCalendar
+#HotIf CheckFirefoxActive("Google Calendar")
+
+; Duplicate gCalendar event under cursor
+CapsLock & d::
+{
+    MouseGetPos(&initialX, &initialY)
+    Click()
+    Sleep(250)
+    ImageSearch(&buttonX, &buttonY, initialX-800, initialY-200, initialX, initialY+200, "*20 C:\Users\aidan\Documents\AutoHotkey\GCalendarThreeDots.png")
+    Click(buttonX, buttonY)
+    Sleep(250)
+    Click(buttonX, buttonY+90)
+    MouseMove(1723, 672) 
+}
+
 #HotIf

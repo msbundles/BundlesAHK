@@ -57,16 +57,18 @@ ShowKeybinds(*) {
         Global Prefix: Caps Lock
         
         Toggle AutoClicker: g
-        Show/Hide Desktop: d
         Move current window to left screen: e
         Move current window to right screen: r
         Fullscreen current window: f
         Open Task Manager: t
         Open Calculator: c
         
-        If Google Photos open on Main Screen in Firefox:
+        Google Photos on Firefox:
             Delete selected photos: b
         
+        Google Calendar on Firefox:
+            Duplicate event under mouse: d
+
         Switch to previous virtual desktop: 3
         Switch to next virtual desktop: 4
     )"
