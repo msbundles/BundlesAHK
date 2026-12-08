@@ -22,8 +22,8 @@ CapsLock & 2:: Send("#^{Right}")
 ; Open calculator
 CapsLock & c:: Run("calc.exe")
 
-; Open Task Manager
-CapsLock & t:: Run("taskmgr.exe")
+; Easier alt tab
+CapsLock & t:: Send("!{Tab}")
 
 ; Fullscreen the active window
 CapsLock & f:: WinMaximize("A")

@@ -60,7 +60,7 @@ ShowKeybinds(*) {
         Move current window to left screen: e
         Move current window to right screen: r
         Fullscreen current window: f
-        Open Task Manager: t
+        Alt Tab: t
         Open Calculator: c
         
         Google Photos on Firefox:
