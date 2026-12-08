@@ -16,8 +16,8 @@ CapsLock & e:: MvWindowFullscreenL()
 CapsLock & r:: MvWindowFullscreenR()
 
 ; Moving virtual desktops
-CapsLock & 3:: Send("#^{Left}")
-CapsLock & 4:: Send("#^{Right}")
+CapsLock & 1:: Send("#^{Left}")
+CapsLock & 2:: Send("#^{Right}")
 
 ; Open calculator
 CapsLock & c:: Run("calc.exe")

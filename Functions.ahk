@@ -69,8 +69,8 @@ ShowKeybinds(*) {
         Google Calendar on Firefox:
             Duplicate event under mouse: d
 
-        Switch to previous virtual desktop: 3
-        Switch to next virtual desktop: 4
+        Switch to previous virtual desktop: 1
+        Switch to next virtual desktop: 2
     )"
     MsgBox(HelpText, "Bert's Keys Help")
 }
