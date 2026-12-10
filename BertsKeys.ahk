@@ -42,13 +42,6 @@ CapsLock & g::
         SetTimer(AutoClick, 0)
 }
 
-; Easy insert citation from Zotero in msword
-CapsLock & v::
-{
-    Click(262, 21)
-    Sleep(300)
-    MouseMove(1725, 671)
-}
 
 ; If firefox is open with google photos focused
 #HotIf CheckFirefoxActive("Google Photos — Mozilla Firefox")
@@ -91,4 +84,15 @@ CapsLock & d::
     MouseMove(1723, 672) 
 }
 
+#HotIf
+
+; Hotkeys for Word
+#HotIf WinActive('ahk_exe winword.exe')
+; Easy insert citation from Zotero in msword
+CapsLock & v::
+{
+    Click(262, 21)
+    Sleep(300)
+    MouseMove(1725, 671)
+}
 #HotIf
